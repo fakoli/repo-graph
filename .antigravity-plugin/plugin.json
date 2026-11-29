@@ -1,0 +1,16 @@
+{
+  "name": "repo-graph",
+  "displayName": "Repo Graph",
+  "version": "0.6.0",
+  "description": "Local repository diagrams and incremental search for large codebases.",
+  "author": {
+    "name": "Fakoli",
+    "url": "https://github.com/fakoli"
+  },
+  "repository": "https://github.com/fakoli/repo-graph",
+  "suggestedPrompts": [
+    "Build a local architecture diagram of this repository",
+    "Search the repository semantically with repo-graph",
+    "Inspect module dependencies and blast radius for a file"
+  ]
+}
